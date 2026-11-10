@@ -8,6 +8,8 @@ The motor-drive model includes PWM switching effects and spatial harmonics. Its 
 
 ## Operating points
 
+<img width="1396" height="930" alt="image" src="https://github.com/user-attachments/assets/4a91ef3e-0f7d-497b-b5fc-258504c2b3c7" />
+
 The complete sweep produces **148 operating points across 15 speeds**, using **absolute torque commands of 10, 25, then 50 N m increments below the torque envelope, followed by the exact envelope endpoint**. Each speed has 7–12 torque steps with the supplied initialization data. Current-profile sampling remains **fixed at 2 μs (500 kHz)**, and each extracted cycle retains its original logged samples without current resampling. The number of samples varies with speed: **7,500 at 1,000 rpm** and **500 at 15,000 rpm** for the supplied four-pole-pair motor. The complete dataset includes one **100% achievable-torque endpoint at each of the 15 speeds**. Sweep settings are applied through `Simulink.SimulationInput` objects, preserving the structure and saved file of `GenerateIPMSMCurrentProfile.slx`.
 
 Run the four MATLAB steps from this folder. The workflow uses
