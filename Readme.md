@@ -1,4 +1,4 @@
-# IPMSM Current Profile Sweep with Constant Sampling Time (Video 3 Artifacts)
+# IPMSM Current Profile Sweep with Constant Sampling Time (Video 4 Artifacts)
 *Built using MATLAB R2026a, Copyright 2026 The MathWorks, Inc.*
 
 
